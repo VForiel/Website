@@ -1,0 +1,39 @@
+# Production sur VPS1 (~/Website). Le reverse proxy partagé (~/reverse-proxy, site vincent.caddy) joint le
+# conteneur « website » par le réseau « proxy ».
+#   website      Caddy : le site statique construit par GitHub Actions (www/current), les médias téléversés
+#                (/media/) et le relais vers Django pour /gestion/ et /api/content/
+#   website-cms  Django : administration du contenu et export JSON lu au build
+# Déploiement : .github/workflows/deploy-vps.yml → ~/deploy/deploy.sh website backend|site → deploy/install.sh
+name: website
+
+services:
+  cms:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    image: website-cms
+    container_name: website-cms
+    restart: unless-stopped
+    env_file: .env
+    volumes:
+      - data:/data
+    networks: [proxy]
+    mem_limit: 256m
+
+  web:
+    image: caddy:2-alpine
+    container_name: website
+    restart: unless-stopped
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - ./www:/srv:ro
+      - data:/data:ro
+    networks: [proxy]
+    mem_limit: 64m
+
+volumes:
+  data:
+
+networks:
+  proxy:
+    external: true

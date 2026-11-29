@@ -1,6 +1,6 @@
 // Import utilities from `astro:content`
 import { defineCollection } from "astro:content";
-import { glob } from "astro/loaders";
+import { cms } from "./utils/cms-loader";
 import { z } from "astro/zod";
 
 // Define a schema for each collection
@@ -12,7 +12,7 @@ const partialDate = z.preprocess((val) => {
 }, z.string());
 
 const projectsCollection = defineCollection({
-    loader: glob({ pattern: '**/*.md', base: './src/content/projects' }),
+    loader: cms('projects', '**/*.md'),
     schema: z.object({
         locale: z.enum(['fr', 'en']).default('fr'),
         title: z.string(),
@@ -27,7 +27,7 @@ const projectsCollection = defineCollection({
 });
 
 const servicesCollection = defineCollection({
-    loader: glob({ pattern: '**/*.md', base: './src/content/services' }),
+    loader: cms('services', '**/*.md'),
     schema: z.object({
         locale: z.enum(['fr', 'en']).default('fr'),
         title: z.string(),
@@ -40,7 +40,7 @@ const servicesCollection = defineCollection({
 });
 
 const associationsCollection = defineCollection({
-    loader: glob({ pattern: '**/*.md', base: './src/content/associations' }),
+    loader: cms('associations', '**/*.md'),
     schema: z.object({
         locale: z.enum(['fr', 'en']).default('fr'),
         title: z.string(),
@@ -62,7 +62,7 @@ const associationsCollection = defineCollection({
 // Publications : une entrée par fichier YAML, commune aux deux langues.
 // Les présentations n'ont pas forcément de titre ; le BibTeX, s'il est fourni, peut être copié depuis la page.
 const publicationsCollection = defineCollection({
-    loader: glob({ pattern: '**/*.yaml', base: './src/content/publications' }),
+    loader: cms('publications', '**/*.yaml'),
     schema: z.object({
         type: z.enum(['article', 'proceedings', 'talk', 'poster', 'thesis']),
         title: z.string().optional(),
