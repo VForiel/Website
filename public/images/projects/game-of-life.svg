@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+<line x1="212.0" y1="72.0" x2="212.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="236.0" y1="72.0" x2="236.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="260.0" y1="72.0" x2="260.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="284.0" y1="72.0" x2="284.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="308.0" y1="72.0" x2="308.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="332.0" y1="72.0" x2="332.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="356.0" y1="72.0" x2="356.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="380.0" y1="72.0" x2="380.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="404.0" y1="72.0" x2="404.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="428.0" y1="72.0" x2="428.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="72.0" x2="428.0" y2="72.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="96.0" x2="428.0" y2="96.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="120.0" x2="428.0" y2="120.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="144.0" x2="428.0" y2="144.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="168.0" x2="428.0" y2="168.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="192.0" x2="428.0" y2="192.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="216.0" x2="428.0" y2="216.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="240.0" x2="428.0" y2="240.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="264.0" x2="428.0" y2="264.0" stroke="#8b909c" stroke-width="1.4"/>
+<line x1="212.0" y1="288.0" x2="428.0" y2="288.0" stroke="#8b909c" stroke-width="1.4"/>
+<rect x="240.0" y="124.0" width="16.0" height="16.0" rx="0" stroke="#c9a45c" fill="#c9a45c"/>
+<rect x="360.0" y="196.0" width="16.0" height="16.0" rx="0" stroke="#6493bd" fill="#6493bd"/>
+<rect x="288.0" y="100.0" width="16.0" height="16.0" rx="0" stroke="#c9a45c" fill="#c9a45c"/>
+<rect x="264.0" y="148.0" width="16.0" height="16.0" rx="0" stroke="#c9a45c" fill="#c9a45c"/>
+<rect x="360.0" y="244.0" width="16.0" height="16.0" rx="0" stroke="#6493bd" fill="#6493bd"/>
+<rect x="288.0" y="148.0" width="16.0" height="16.0" rx="0" stroke="#c9a45c" fill="#c9a45c"/>
+<rect x="360.0" y="220.0" width="16.0" height="16.0" rx="0" stroke="#6493bd" fill="#6493bd"/>
+<rect x="288.0" y="124.0" width="16.0" height="16.0" rx="0" stroke="#c9a45c" fill="#c9a45c"/>
+</svg>

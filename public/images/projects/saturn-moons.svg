@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+<circle cx="300.0" cy="180.0" r="48.0" stroke="#c9a45c" fill="none"/>
+<ellipse cx="300" cy="180" rx="98" ry="26" transform="rotate(-12 300 180)" stroke="#c9a45c"/>
+<ellipse cx="300" cy="180" rx="78" ry="19" transform="rotate(-12 300 180)" stroke="#8b909c" stroke-width="2.1"/>
+<ellipse cx="300" cy="180" rx="130" ry="35.1" transform="rotate(-12 300 180)" stroke="#8b909c" stroke-width="1.4" stroke-dasharray="3 7"/>
+<circle cx="423.6" cy="164.3" r="6.0" fill="#6493bd"/>
+<ellipse cx="300" cy="180" rx="170" ry="45.9" transform="rotate(-12 300 180)" stroke="#8b909c" stroke-width="1.4" stroke-dasharray="3 7"/>
+<circle cx="162.4" cy="233.4" r="4.0" fill="#6493bd"/>
+<ellipse cx="300" cy="180" rx="205" ry="55.4" transform="rotate(-12 300 180)" stroke="#8b909c" stroke-width="1.4" stroke-dasharray="3 7"/>
+<circle cx="383.8" cy="112.2" r="7.0" fill="#6493bd"/>
+<ellipse cx="300" cy="180" rx="235" ry="63.5" transform="rotate(-12 300 180)" stroke="#8b909c" stroke-width="1.4" stroke-dasharray="3 7"/>
+<circle cx="395.6" cy="220.1" r="3.0" fill="#6493bd"/>
+</svg>

@@ -4,7 +4,7 @@ description: "Exploration project to test the idea of using Machine Learning to 
 end-date: 2022
 tags: ["Machine Learning", "Astro", "Academic"]
 featured: false
-image: "/images/projects/IA_tno-detection-ml.webp"
+image: "/images/projects/tno-detection-ml.svg"
 locale: en
 ---
 

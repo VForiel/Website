@@ -463,3 +463,11 @@ body::after {
         navigation: none;
     }
 }
+
+/* Image au fond transparent (SVG) : le décor derrière reste visible, mais flouté */
+div.image-backdrop[class],
+img.image-backdrop[class] {
+    background-color: color-mix(in srgb, var(--color-background-secondary) 55%, transparent);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+}

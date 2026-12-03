@@ -6,7 +6,7 @@ end-date: 2023-06
 tags: ["Machine Learning", "Astro", "Simulation", "Academic"]
 url: "https://github.com/VForiel/M2-Unveiling-3D-structure-of-pre-stellar-cores"
 featured: false
-image: "/images/projects/IA_prestellar-cores-3d.webp"
+image: "/images/projects/prestellar-cores-3d.svg"
 locale: en
 ---
 

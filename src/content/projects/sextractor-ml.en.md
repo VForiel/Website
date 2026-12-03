@@ -6,7 +6,7 @@ end-date: 2023-01
 tags: ["Machine Learning", "Astro", "Academic"]
 url: "https://github.com/VForiel/M2-Sextractor-driven-by-Machine-Learning"
 featured: false
-image: "/images/projects/IA_sextractor-ml.webp"
+image: "/images/projects/sextractor-ml.svg"
 locale: en
 ---
 

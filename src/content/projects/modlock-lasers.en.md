@@ -3,7 +3,7 @@ title: "Modlock Lasers"
 description: "Simulation of laser mode correlation in a cavity to create laser pulses"
 end-date: 2022
 tags: ["Simulation", "Physics", "Academic"]
-image: "/images/projects/IA_modlock-lasers.webp"
+image: "/images/projects/modlock-lasers.svg"
 featured: false
 locale: en
 ---

@@ -4,7 +4,7 @@ description: "Writing of a Vikidia page to popularize astrophysics topics relate
 end-date: 2020
 tags: ["Astro", "Outreach", "Academic"]
 featured: false
-image: "/images/projects/IA_vikidia-black-holes.webp"
+image: "/images/projects/vikidia-black-holes.svg"
 locale: en
 url: "https://fr.vikidia.org/wiki/Trou_noir"
 ---

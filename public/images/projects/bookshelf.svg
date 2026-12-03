@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+<line x1="130.0" y1="280.0" x2="510.0" y2="280.0" stroke="#8b909c"/>
+<line x1="130.0" y1="288.0" x2="510.0" y2="288.0" stroke="#8b909c"/>
+<rect x="150.0" y="160.0" width="22.0" height="120.0" rx="0" stroke="#6493bd" fill="none"/>
+<rect x="178.0" y="180.0" width="18.0" height="100.0" rx="0" stroke="#8b909c" fill="none"/>
+<rect x="202.0" y="150.0" width="26.0" height="130.0" rx="0" stroke="#c9a45c" fill="none"/>
+<rect x="234.0" y="170.0" width="20.0" height="110.0" rx="0" stroke="#6493bd" fill="none"/>
+<rect x="260.0" y="185.0" width="16.0" height="95.0" rx="0" stroke="#8b909c" fill="none"/>
+<path d="M282,280 L320,170 L336,176 L298,280" stroke="#8b909c" fill="none"/>
+<polygon points="430.0,154.0 475.0,180.0 430.0,206.0 385.0,180.0" stroke="#c9a45c" fill="none"/><line x1="385.0" y1="180.0" x2="385.0" y2="232.0" stroke="#c9a45c"/><line x1="475.0" y1="180.0" x2="475.0" y2="232.0" stroke="#c9a45c"/><line x1="430.0" y1="206.0" x2="430.0" y2="258.0" stroke="#c9a45c"/><polyline points="385.0,232.0 430.0,258.0 475.0,232.0" stroke="#c9a45c" fill="none"/>
+</svg>

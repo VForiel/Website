@@ -14,3 +14,8 @@ export async function publicImageSize(path: string | undefined): Promise<{ width
         return undefined;
     }
 }
+
+/** Image au fond transparent (SVG) : on lui met un fond flouté pour qu'elle reste lisible. */
+export function hasTransparentBackground(path: string | undefined): boolean {
+    return /\.svg$/i.test(path ?? "");
+}

@@ -4,7 +4,7 @@ description: "Rédaction d'une page Vikidia pour vulgariser les sujets d'astroph
 end-date: 2020
 tags: ["Astro", "Vulgarisation", "Académique"]
 featured: false
-image: "/images/projects/IA_vikidia-black-holes.webp"
+image: "/images/projects/vikidia-black-holes.svg"
 locale: fr
 url: "https://fr.vikidia.org/wiki/Trou_noir"
 ---

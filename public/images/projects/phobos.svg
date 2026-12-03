@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5">
+<rect x="110.0" y="170.0" width="420.0" height="120.0" rx="4" stroke="#8b909c" fill="none"/>
+<circle cx="135.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="135.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="135.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="169.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="169.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="169.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="203.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="203.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="203.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="237.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="237.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="237.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="271.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="271.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="271.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="305.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="305.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="305.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="339.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="339.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="339.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="373.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="373.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="373.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="407.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="407.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="407.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="441.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="441.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="441.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="475.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="475.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="475.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<circle cx="509.0" cy="196.0" r="1.8" fill="#8b909c"/>
+<circle cx="509.0" cy="230.0" r="1.8" fill="#8b909c"/>
+<circle cx="509.0" cy="264.0" r="1.8" fill="#8b909c"/>
+<rect x="140.0" y="205.0" width="50.0" height="30.0" rx="3" stroke="#6493bd" fill="none"/>
+<line x1="190.0" y1="220.0" x2="260.0" y2="220.0" stroke="#c9a45c"/>
+<ellipse cx="270" cy="220" rx="6" ry="22" stroke="#6493bd"/>
+<line x1="276.0" y1="220.0" x2="340.0" y2="220.0" stroke="#c9a45c"/>
+<rect x="340.0" y="206.0" width="70.0" height="28.0" rx="3" stroke="#6493bd" fill="none"/>
+<line x1="410.0" y1="220.0" x2="460.0" y2="220.0" stroke="#c9a45c"/>
+<rect x="460.0" y="205.0" width="34.0" height="30.0" rx="3" stroke="#6493bd" fill="none"/>
+<rect x="250.0" y="50.0" width="140.0" height="80.0" rx="6" stroke="#8b909c" fill="none"/>
+<path d="M266,76 l10,8 l-10,8" stroke="#c9a45c" fill="none"/>
+<line x1="286.0" y1="92.0" x2="316.0" y2="92.0" stroke="#c9a45c"/>
+<path d="M320,130 L320,150 L375,150 L375,206" stroke="#8b909c" fill="none" stroke-dasharray="4 6"/>
+</svg>

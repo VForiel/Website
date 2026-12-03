@@ -3,7 +3,7 @@ title: "Allay Core"
 description: "Le cœur de développement partagé pour le réseau de bots Discord Allay, développé en Python"
 end-date: 2023-01
 tags: ["Informatique", "Associatif", "Software"]
-image: "/images/projects/IA_allay-core.webp"
+image: "/images/projects/allay-core.svg"
 url: "https://github.com/Allay-bots/Core"
 featured: false
 locale: fr

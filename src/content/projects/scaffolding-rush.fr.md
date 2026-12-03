@@ -3,7 +3,7 @@ title: "Scaffolding Rush"
 description: "Mini-jeu compétitif sur Minecraft"
 end-date: 2020-05
 tags: ["Jeux", "Software", "Associatif"]
-image: "/images/projects/IA_scaffolding-rush.webp"
+image: "/images/projects/scaffolding-rush.svg"
 url: "https://gunivers.net/blazing-scaffolding/"
 featured: false
 locale: fr
