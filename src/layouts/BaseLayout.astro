@@ -172,14 +172,13 @@ const ogImage = new URL(`/og/${lang === "fa" || pagePath === "" ? "fr" : pagePat
 
         <!-- Styles importés via frontmatter -->
 
-        <script defer src="https://cloud.umami.is/script.js" data-website-id="c3edc03f-6667-4feb-85f3-caf3baa000b4" data-do-not-track="true"></script>
-
     </head>
     <body>
         <slot />
         <PoppyEasterEgg lang={lang} />
         <script>
             import "../scripts/secrets";
+            import "../scripts/visit";
         </script>
     </body>
 </html>

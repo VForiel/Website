@@ -31,20 +31,20 @@ export default defineConfig({
     // sitemap : plan du site pour les moteurs de recherche (sitemap-index.xml), annoncé dans public/robots.txt
     integrations: [ogImages(), sitemap({ filter: (page) => !page.includes('/publications/') })], // publications : page cachée (noindex)
     // Content Security Policy en balise <meta> (GitHub Pages ne permet pas d'en-têtes) :
-    // Astro y ajoute l'empreinte de chaque script et style inline. Seul tiers autorisé : Umami (statistiques).
+    // Astro y ajoute l'empreinte de chaque script et style inline. Aucun tiers : statistiques servies par le site (/vu/).
     security: {
         csp: {
             directives: [
                 "default-src 'self'",
                 "img-src 'self' data:",
                 "font-src 'self' data:",
-                "connect-src 'self' https://cloud.umami.is https://gateway.umami.is",
+                "connect-src 'self'",
                 "object-src 'none'",
                 "base-uri 'self'",
                 "form-action 'self'",
             ],
             scriptDirective: {
-                resources: ["'self'", 'https://cloud.umami.is'],
+                resources: ["'self'"],
                 hashes: inlineScriptHashes(),
             },
             styleDirective: {

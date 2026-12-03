@@ -5,7 +5,7 @@ import Section from "../../components/Section.astro";
 
 <PageLayout
     title="Privacy - Vincent Foriel"
-    description="Privacy policy of Vincent Foriel's website: cookie-free visit statistics (Umami), no forms."
+    description="Privacy policy of Vincent Foriel's website: cookie-free visit statistics with no third-party service, no forms."
     currentPath={Astro.url.pathname}
 >
     <Section>
@@ -14,15 +14,20 @@ import Section from "../../components/Section.astro";
 
             <h2>Visit statistics</h2>
             <p>
-                To know which pages are read, this website uses <a href="https://umami.is">Umami</a> (Umami Cloud
-                service). It sets no cookies and serves no advertising. For each page view it records the page, the
-                website you came from, the type of browser, operating system and device, the language and the country.
-                Your IP address is sent to it to work out the country but, according to Umami, it is not stored. The
-                details are in <a href="https://umami.is/privacy">Umami's privacy policy</a>.
+                To know which pages are read, the website counts its visits itself, with no third-party service, no
+                cookies and no advertising. When a page has been on screen for one second, your browser reports it to
+                the server, then sends the time spent on it when you leave. What is stored: the page, the date, the
+                website you came from, your browser (its user agent, which also tells the operating system and the type
+                of device), your preferred languages, and your truncated IP address (the last number is erased before
+                anything is stored, which is enough to work out the country but no longer to identify you). The country
+                is worked out on the server with the free <a href="https://db-ip.com">DB-IP</a> database, without
+                sending your address to anyone. The pages seen during one visit are linked together, without cookies,
+                by a non-reversible fingerprint of the truncated address and the browser. This data is only for me, is
+                never shared and is deleted after one year.
             </p>
             <p>
-                If you would rather not be counted, a content blocker or the "Do Not Track" setting of your browser is
-                enough: the website works the same way.
+                If you would rather not be counted, turn on the "Do Not Track" or "Global Privacy Control" setting of
+                your browser, or disable JavaScript: nothing is sent then, and the website works the same way.
             </p>
 
             <h2>Storage in your browser</h2>
@@ -34,7 +39,8 @@ import Section from "../../components/Section.astro";
             <h2>Hosting</h2>
             <p>
                 The website is served by a server I rent at OVHcloud. Like any web server, it receives the IP address
-                of visitors to deliver the pages, but it keeps no log of visits. The only cookies set by the server
+                of visitors to deliver the pages, but it keeps no log of them (apart from the statistics described
+                above). The only cookies set by the server
                 belong to the administration area, used only to manage the content of the website.
             </p>
 
