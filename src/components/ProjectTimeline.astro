@@ -1,6 +1,7 @@
 ---
 import { parsePartialDate, formatPartialDate, buildDateLabel } from "../utils/dates";
 import { designation } from "../utils/catalogue";
+import { hasTransparentBackground } from "../utils/imageSize";
 
 interface Props {
     projects: Array<{
@@ -364,7 +365,7 @@ const t = labels[lang];
             }
 
             if (shouldShow) {
-                item.style.display = "grid";
+                item.style.display = "";
                 item.classList.add("visible");
                 visibleCount++;
             } else {
@@ -377,7 +378,7 @@ const t = labels[lang];
 
         // Apply is-first and is-last to visible elements
         const visibleItems = Array.from(timelineItems).filter(
-            (item) => (item as HTMLElement).style.display === "grid",
+            (item) => (item as HTMLElement).style.display !== "none",
         );
         visibleItems.forEach((item, index) => {
             item.classList.toggle("is-first", index === 0);
@@ -915,19 +916,6 @@ const t = labels[lang];
 
     /* Responsive design */
     @media (max-width: 768px) {
-        .timeline-item {
-            grid-template-columns: 16px 1fr;
-            gap: var(--space-3);
-        }
-
-        .timeline-date {
-            display: none;
-        }
-
-        .timeline-marker {
-            width: 16px;
-        }
-
         .timeline-card__inner,
         .catalogue-head {
             grid-template-columns: 3.5rem minmax(0, 1fr);
